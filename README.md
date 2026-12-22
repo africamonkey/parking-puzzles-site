@@ -36,13 +36,12 @@ Keep them in sync with the code — every claim below is checked against the pro
 
 ## The App Store link
 
-The call to action points at an App Store *search* for the exact title, because the
-app is not published yet:
+The call to action points at the app's permanent store page:
 
 ```
-https://apps.apple.com/us/search?term=Car%20Parking%20Puzzles%203D
+https://apps.apple.com/app/id6850235373
 ```
 
-The search resolves to the app as soon as it is on the store, and it never becomes a
-dead link in the meantime. Once the listing is live, replace it with the permanent
-`https://apps.apple.com/app/id<APP_ID>` URL in `index.html`.
+The App ID was taken from the App Store Connect record for *Car Parking Puzzles 3D*.
+The same URL is worth keeping in `docs/ios/app-store-metadata.md` and
+`docs/ios/release-checklist.md`, so a future version does not have to look it up again.
