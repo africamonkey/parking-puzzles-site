@@ -34,6 +34,14 @@ Keep them in sync with the code — every claim below is checked against the pro
   A12-class chip or newer (the mobile renderer forces the A12 performance floor).
 - **Contact:** Kaiqi Wang, gzez2012@163.com.
 
+### The app version is deliberately not on these pages
+
+The support page used to state `1.0 (build 3)`. Every release then had to edit
+the page and republish the site, and a stale build number on a live support page
+is worse than none. The App Store listing and TestFlight are the single source
+of truth, so the page points there instead. **Do not add a version or build
+number back** — that is what makes a release a one-step process.
+
 ## The App Store link
 
 The call to action points at the app's permanent store page:
